@@ -1,8 +1,9 @@
 ---
 layout: page
-title: projects
+title: 作ったもの
+nav_title: 作ったもの
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: 作った解析ツール・図・可視化などの置き場。少しずつ増やしていくよ。
 nav: true
 nav_order: 3
 display_categories: [work, fun]

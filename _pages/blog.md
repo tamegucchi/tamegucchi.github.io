@@ -1,7 +1,8 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
+title: ブログ
+nav_title: ブログ
 nav: true
 nav_order: 1
 pagination:
