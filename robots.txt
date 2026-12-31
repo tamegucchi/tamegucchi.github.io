@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://tamegucchi.github.io/sitemap.xml
