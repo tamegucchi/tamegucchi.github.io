@@ -1,0 +1,13 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+#
+# ▼ まだSNSを決めてないので、全部コメントアウト（行頭の # を外すと表示される）
+# ▼ ハンドル「タメぐっち」でX・YouTube等のアカウントを作ったら、ここに書けば自動でアイコンが並ぶよ
+#
+# x_username: tameguicchi            # X (Twitter) のユーザー名（@は不要）
+# youtube_id: "@tameguicchi"         # YouTube チャンネル
+# github_username: YutaNakamura7     # GitHub
+# email: tameguicchi@example.com     # 公開してよいメール（載せたくなければそのまま）
+# scholar_userid:                    # Google Scholar の ID（本物の論文が出たら）
+rss_icon: true # comment this line to hide the RSS icon
