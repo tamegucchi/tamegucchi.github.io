@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: タメ口でがん免疫を語る大学院生 🦌 論文を読み解いて、面白いものを作る。
+subtitle: タメ口でがん免疫を語る大学院生  論文を読み解いて、面白いものを作る。
 
 profile:
   align: right
@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-はじめまして、**タメぐっち**です🦌
+はじめまして、**タメぐっち**です
 
 がん免疫を学ぶ大学院生。ここは、**読んだ論文を自分の言葉で噛み砕いて、面白いものを作っていく場所**。
 
